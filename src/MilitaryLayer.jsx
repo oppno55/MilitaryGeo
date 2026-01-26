@@ -8,15 +8,26 @@ import osmtogeojson from "osmtogeojson";
 const MILITARY_TYPES = [
     "barracks",
     "naval_base",
-    // TODO: Dodaj więcej typów:
-    // "airfield", "training_area", "range", "office", "danger_area", "shelter", "bunker"
+    "airfield",
+    "training_area",
+    "range",
+    "office",
+    "danger_area",
+    "shelter",
+    "bunker"
 ];
 
 // ---- ETYKIETY ----
 const MILITARY_LABELS = {
     barracks: "Koszary",
     naval_base: "Baza morska",
-    // TODO: Dodaj tłumaczenia dla nowych typów
+    airfield: "Lotnisko",
+    training_area: "Obszar szkoleniowy",
+    range: "Strzelnica",
+    office: "Biuro",
+    danger_area: "Obszar niebezpieczny",
+    shelter: "Schron",
+    bunker: "Bunkier"
 };
 
 // ---- KOMPONENT ----
@@ -109,8 +120,8 @@ export default function MilitaryOSMLayer() {
             <div
                 style={{
                     position: "absolute",
-                    top: "20px",
-                    left: "20px",
+                    top: "10px",
+                    left: "60px",
                     zIndex: 9999,
                     background: "rgba(255,255,255,0.9)",
                     padding: "10px",
